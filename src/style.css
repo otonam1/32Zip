@@ -1,0 +1,23 @@
+:root{--bg:#24272c;--top:#202328;--line:#474c54;--sel:#35577d;--text:#eef0f3}
+[data-theme=blue]{--bg:#e4edf6;--top:#6f9fd0;--line:#a9bdd3;--sel:#9cc6f0;--text:#14202c}
+[data-theme=green]{--bg:#1e3025;--top:#1b2b21;--line:#48624f;--sel:#35684a;--text:#eef4ef}
+*{box-sizing:border-box;margin:0}
+body{height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--text);font:14px "Segoe UI",sans-serif;user-select:none;overflow:hidden}
+button,input{font:inherit;color:inherit;background:none;border:0}
+button{cursor:pointer;padding:4px 10px}button:hover{background:var(--sel)}button:disabled{opacity:.35}
+img{image-rendering:pixelated}
+header{display:flex;align-items:center;gap:8px;padding-left:10px;height:40px;background:var(--top);-webkit-app-region:drag;font-size:18px}
+header img{width:30px}header i{flex:1}header button{-webkit-app-region:no-drag;height:40px;width:48px}
+nav,#tools,#bar,footer{display:flex;border-bottom:1px solid var(--line)}
+.menu{position:relative}.menu div{display:none;position:absolute;z-index:2;background:var(--bg);border:1px solid var(--line);min-width:180px}
+.menu:hover div{display:grid}.menu div button{text-align:left}
+#tools button{flex:1;display:grid;justify-items:center;margin:6px 0;border-right:1px solid var(--line)}#tools img{height:34px}
+#bar{padding:6px;gap:4px}#addr{flex:1;display:flex;align-items:center;gap:8px;border:1px solid var(--line);padding:0 8px}#addr img{width:22px}#path{flex:1}
+main{flex:1;display:flex;min-height:0}
+aside{width:200px;border-right:1px solid var(--line);padding:6px}
+aside button{display:flex;align-items:center;gap:10px;width:100%;padding:7px}aside img{width:22px}
+section{flex:1;overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}
+th{position:sticky;top:0;background:var(--bg);text-align:left;font-weight:400;padding:7px 12px;border:1px solid var(--line)}
+td{padding:5px 12px;border-bottom:1px solid var(--line)}td img{width:22px;vertical-align:middle;margin-right:10px}
+tr.on{background:var(--sel)}
+footer{justify-content:space-between;padding:7px 14px;border-top:1px solid var(--line)}
